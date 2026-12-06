@@ -1,0 +1,29 @@
+# Loader-component jars FastBoot prefetch's path K is audited against: url sha256 (sha256 pinned 2026-11-21 after
+# checking each download against Maven's published .sha1). Used by tools/prefetch/allowlist/gen.sh and
+# tools/tests/run.sh (prefetch sets). Fabric Loader 0.18.0-0.20.1 (design §10) with the Mixin and ASM builds their
+# installer metadata names.
+https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.18.0/fabric-loader-0.18.0.jar ecdd5b084a192b70e6a42e52894f1245b925faacbc187542fbb361b19c48aeba
+https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.18.1/fabric-loader-0.18.1.jar 8ccb0a2071893ce0e0d84c1a397d318b0c185e5fc0295d22461c02b17743d6c5
+https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.18.2/fabric-loader-0.18.2.jar 3ab7f6b1732170394e77c9f31f8b598928f8766546f9849482431ddbd21f1acd
+https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.18.3/fabric-loader-0.18.3.jar 06cb80d99e51912cd2f3802c565d57222239b33db44b3bc54deea0703ff0036c
+https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.18.4/fabric-loader-0.18.4.jar ea300b841949a290641db8c137e3da205462a089a7472d8f1657179fd23bcf4a
+https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.18.5/fabric-loader-0.18.5.jar f537a56d58b84b02cde55a1b2e7a152c45d28f58028aff81c6a71821327e25f6
+https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.18.6/fabric-loader-0.18.6.jar 2bc15285dde1d5b9ea3c8444d7063c60184c7e21883785e180f7a26e93772e41
+https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.19.0/fabric-loader-0.19.0.jar 97afcb471fdde8cca40de3f3fbcebb443711975573ef9a52bc80636c651305d4
+https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.19.1/fabric-loader-0.19.1.jar a887c3a6708afcb3e1a174ab774902768bcc3216d261b0b68d2d1537e4db86f3
+https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.19.2/fabric-loader-0.19.2.jar 1b91025ac6b5253a49aabb22f658b5eed9fbba6dc88eb0e4a9364c7b2d1d1865
+https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.19.3/fabric-loader-0.19.3.jar 73eed8c34bbad0320a2a3cba5346351e822f74f82b3f3c060574068474132958
+https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.19.4/fabric-loader-0.19.4.jar e8918f8384f550da82023abc8e805ddf57bdda32472a44fced4b1b050bfdb84b
+https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.19.5/fabric-loader-0.19.5.jar 93044e4dd46de5d8136701292f05e868da096d2c9fddb4793e4fdbcc63efc695
+https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.20.0/fabric-loader-0.20.0.jar 911ad609f6faf309401fae4f5c8a20e665c11b475d66befc41dd35ea6f41e15e
+https://maven.fabricmc.net/net/fabricmc/fabric-loader/0.20.1/fabric-loader-0.20.1.jar d0c5a082e07410aaff9de7ab196aa6b4236002870f9ba3ad5c1260fcce5110ad
+https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.16.5+mixin.0.8.7/sponge-mixin-0.16.5+mixin.0.8.7.jar bf65996f6edd93ba4061a175e2c814205c1ba694357a1e5a336c7ba5078ca376
+https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.0+mixin.0.8.7/sponge-mixin-0.17.0+mixin.0.8.7.jar e7889fcd185e4199052dcbcf0fe2128581cbf8630aea7feb37429667b1ba49a9
+https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.1+mixin.0.8.7/sponge-mixin-0.17.1+mixin.0.8.7.jar 855815cdfd685daf1a6c6ac391669754b805ce4e6ae1bc900ed29eedba48b806
+https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.2+mixin.0.8.7/sponge-mixin-0.17.2+mixin.0.8.7.jar 95cef6aebd9da1559cf9c4624eafae2ce1242d0167e3587d5d62c488e45b6999
+https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.3+mixin.0.8.7/sponge-mixin-0.17.3+mixin.0.8.7.jar 9e90efec71d2bad5b96c9089f019d14a8603227d3c5f408d12f53fae89d99d41
+https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.4+mixin.0.8.7/sponge-mixin-0.17.4+mixin.0.8.7.jar 1f0ae44db7295f8626f33b1dc0ad7f043d8954a8d6847247875fcc5dfcecc934
+https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.17.5+mixin.0.8.7/sponge-mixin-0.17.5+mixin.0.8.7.jar 03f0065023bfc3045d71bfb99872451d9ad5a0800a5a0dac34ab8c7d5c134f5d
+https://repo1.maven.org/maven2/org/ow2/asm/asm/9.9/asm-9.9.jar 03d99a74ad1ee5c71334ef67437f4ef4fe3488caa7c96d8645abc73c8e2017d4
+https://repo1.maven.org/maven2/org/ow2/asm/asm/9.10.1/asm-9.10.1.jar ed825d10ab1399c8c0cb669e688cf0c8c82629b4c8399b58352b68e92ca10fcb
+https://repo1.maven.org/maven2/org/ow2/asm/asm/9.11/asm-9.11.jar 5fe3b469b8646e5bc53a897840952d63b712d4923d2a7a26aebc585f1fec7676

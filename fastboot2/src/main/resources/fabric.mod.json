@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": ["${mod_authors}"],
+  "contact": {
+    "homepage": "${mod_homepage}",
+    "sources": "${mod_sources}",
+    "issues": "${mod_issues}"
+  },
+  "license": "LicenseRef-${mod_license}",
+  "icon": "assets/fastboot/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["net.dnlayu.fastboot.fabric.FastBootFabric"]
+  },
+  "mixins": [
+    { "config": "fastboot.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": "${fabric_loader_range}",
+    "minecraft": ${fabric_minecraft_depends},
+    "java": ">=${java_version}"
+  }
+}

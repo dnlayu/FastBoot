@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "fbprobe",
+  "version": "${probe_version}",
+  "name": "FastBoot light parity probe (test harness)",
+  "description": "Test harness only, never shipped. Does nothing unless -Dfbprobe.out is set.",
+  "license": "LicenseRef-PolyForm-Shield-1.0.0",
+  "environment": "client",
+  "entrypoints": { "client": ["net.dnlayu.fbprobe.fabric.ProbeFabric"] },
+  "mixins": [ { "config": "fbprobe.mixins.json", "environment": "client" } ],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "${fabric_minecraft_predicate}", "java": ">=${java_version}" }
+}

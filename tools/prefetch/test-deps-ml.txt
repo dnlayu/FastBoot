@@ -1,0 +1,16 @@
+# Test-only dependencies of the path-ML sets (tools/tests/run.sh prefetch-ml, prefetch-pkg): url sha256, pinned
+# 2026-11-21, each checked against the repository's .sha1 first. The AT 10 engine's parser runtime (antlr4), ASM's
+# commons/util/analysis for Nashorn (NeoForge's JS coremods engine, coremods 7.0.3, runs on it), Nashorn itself.
+# Not part of the allow-list (gen.sh reads only jars-*.txt).
+https://maven.neoforged.net/releases/net/neoforged/coremods/7.0.3/coremods-7.0.3.jar d24c0d3e31af23cac36a0f9f98654b875f678b27ddccd8b28d331c1878a6de4a
+https://repo1.maven.org/maven2/org/antlr/antlr4-runtime/4.13.1/antlr4-runtime-4.13.1.jar 54665d2838cc66458343468efc539e454fc95b46a8a04b13c6ac43fc9be63505
+https://repo1.maven.org/maven2/org/openjdk/nashorn/nashorn-core/15.4/nashorn-core-15.4.jar 6f816e84dfd63a81d4eaa7829c08337bbaff3ec683ff3bf6bbd90d017a00dc6f
+https://repo1.maven.org/maven2/org/ow2/asm/asm-analysis/9.5/asm-analysis-9.5.jar 39f1cf1791335701c3b02cae7b2bc21057ec9a55b2240789cb6d552b2b2c62fa
+https://repo1.maven.org/maven2/org/ow2/asm/asm-analysis/9.8/asm-analysis-9.8.jar e640732fbcd3c6271925a504f125e38384688f4dfbbf92c8622dfcee0d09edb9
+https://repo1.maven.org/maven2/org/ow2/asm/asm-commons/9.5/asm-commons-9.5.jar 72eee9fbafb9de8d9463f20dd584a48ceeb7e5152ad4c987bfbe17dd4811c9ae
+https://repo1.maven.org/maven2/org/ow2/asm/asm-commons/9.8/asm-commons-9.8.jar 3301a1c1cb4c59fcc5292648dac1d7c5aed4c0f067dfbe88873b8cdfe77404f4
+https://repo1.maven.org/maven2/org/ow2/asm/asm-util/9.5/asm-util-9.5.jar c467f1bb3c08888f47243e2d475209b34a772d627e44fca06752e18bb038bd74
+https://repo1.maven.org/maven2/org/ow2/asm/asm-util/9.8/asm-util-9.8.jar 8ba0460ecb28fd0e2980e5f3ef3433a513a457bc077f81a53bdc75b587a08d15
+# P3b: Sinytra Connector 2.0.0-beta.17 for NeoForge 1.21.1 (Modrinth, sha512-checked; pinned in mlpins/inputs.txt): the
+# ML smoke loads its REAL LenientRuntimeEnumExtender and ConnectorPreLaunchPlugin (C6 pins).
+https://cdn.modrinth.com/data/u58R1TMW/versions/IITF0PRC/connector-2.0.0-beta.17%2B1.21.1-full.jar ca70b57df3a7a4e8d211fea7ff3ae77e768482af374f26bf953ff5fd755564f0

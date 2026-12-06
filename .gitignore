@@ -1,0 +1,64 @@
+# gradle
+
+.gradle/
+build/
+out/
+classes/
+
+# eclipse
+
+*.launch
+
+# idea
+
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# vscode
+
+.settings/
+.vscode/
+bin/
+.classpath
+.project
+
+# macos
+
+*.DS_Store
+
+# fabric/neoforge
+
+run/
+user_jvm_args.txt
+
+# java
+
+hs_err_*.log
+replay_*.log
+*.hprof
+*.jfr
+
+# development/temp files
+
+*.log
+*_log*.txt
+*_benchmark*.log
+dump_*.txt
+deps.txt
+methods.txt
+temp_*.txt
+
+# Build Artifacts
+*.jar
+!**/gradle/wrapper/gradle-wrapper.jar
+
+# Python Virtual Environment
+pyvenv.cfg
+lib/
+lib64/
+bin/
+Include/
+__pycache__/
+*.pyc

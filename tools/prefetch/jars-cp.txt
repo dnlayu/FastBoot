@@ -1,0 +1,17 @@
+# Loader-component jars FastBoot prefetch's path CP is audited against: url sha256 (pinned 2026-11-21). Used by
+# tools/prefetch/allowlist/gen.sh and tools/tests/run.sh (prefetch-cp sets). FML (net.neoforged.fancymodloader:loader)
+# for every NeoForge 21.10-26.3 release (tools/prefetch/tiera/neoforge-builds.txt): 21.10 -> 10.0.32, 21.11 -> 10.0.36,
+# 26.1.2.71-76 -> 11.0.13, 26.1.2.77+ -> 11.0.15, 26.2 -> 11.0.16, 26.3.0.76-114 -> 12.0.12, 26.3.0.115 -> 12.0.16;
+# the access-transformer library (11.0.2 on every CP line); the ASM builds those NeoForge versions name (9.8, 9.9.1;
+# 9.10.1 and 9.11 are in jars-k.txt, as is every Mixin build they use: 0.16.5, 0.17.3, 0.17.4, 0.17.5).
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/10.0.32/loader-10.0.32.jar 36935dd6403d291439f4478f40acd9dcb853aedab835dd301a028edc9b1a7298
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/10.0.36/loader-10.0.36.jar 5711bb95b45b421ada6e5f0f4600ac441c3509446178da5de927135f8bd6b0c9
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/11.0.13/loader-11.0.13.jar 0733e428e876516cfcf6ebd6a50a174ee1ebc9f25801f74ba529f5ed71a0d85b
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/11.0.15/loader-11.0.15.jar dad0947efdfbc1b09f52c7779c86c3660ed6d385fd5c07b3b649332f6f75a429
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/11.0.16/loader-11.0.16.jar 73a5cc860b452e80cf0a9789f32ae08a43be180221819b7d339b84391e1e5a97
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/12.0.12/loader-12.0.12.jar 24e64f915da20669431445ffab5f567552c3e01fd3c5c2cf000e5ceb75424a27
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/12.0.16/loader-12.0.16.jar 1637999b29ff82124126306e23e7572d7201ce3ffb98f5f7da399fb81f4f813d
+https://maven.neoforged.net/releases/net/neoforged/accesstransformers/11.0.2/accesstransformers-11.0.2.jar e5f175eca04f3ab68dab45742323f5c38d1b61cf9a098b5ad85bd1d19621cdba
+https://maven.neoforged.net/releases/net/neoforged/accesstransformers/at-parser/11.0.2/at-parser-11.0.2.jar 546bf36537c606b4d14cb1a313873f41fba13837d067987a32170c4a3199f08a
+https://repo1.maven.org/maven2/org/ow2/asm/asm/9.8/asm-9.8.jar 876eab6a83daecad5ca67eb9fcabb063c97b5aeb8cf1fca7a989ecde17522051
+https://repo1.maven.org/maven2/org/ow2/asm/asm/9.9.1/asm-9.9.1.jar 6f3828a215c920059a5efa2fb55c233d6c54ec5cadca99ce1b1bdd10077c7ddd

@@ -1,0 +1,17 @@
+# Fabric Loader builds whose audited SOURCE files (allow-list fabric-loader prefixes; comments, imports, whitespace
+# ignored) were reviewed. version TAB digest (tools/prefetch/audit/watch.py fabric-src --print-digests) TAB note.
+0.18.0	2f432deca6e51b7d1144f8d23933897240cb7ff70db375c9c55e2ff0a73b001a	R2/R3 source audit (design v2-v3.2)
+0.18.1	3586fb309bea2db392848ed82da603516ce4c28d6452147292e2eac2c1ec6f60	R2/R3 source audit
+0.18.2	aa2d6cf43731eaed0c2b9e42f1038e8d0fe63890171cf890b75317bda6103499	R2/R3 source audit
+0.18.3	123fd27d5affddc5900686d9e3e7c0e5b9965988d4d33c1bc60ea1e1e00e076b	R2/R3 source audit
+0.18.4	8ffa2a2ecb0bd610357e52494b64635a6ad9a205f3461e0426b4eefee77a5186	R2/R3 source audit
+0.18.5	f4f54c4e6a8de79b35d576ff0558e2e2ec8452febf1d3c78e7ba6d5772311c9e	P2d 2026-11-21: vs 0.18.4 only FabricLoaderImpl.VERSION
+0.18.6	fcfd95bdde9a7a0186dd83bc61a043ec43ee5fa0980629c087d5380e6cb8255c	P2d: + MixinServiceKnot.getMaxCompatibilityLevel JAVA_25 (Mixin config acceptance, not the define path)
+0.19.0	8b13b653eaf06caec418929d06bab1d02191db4b7cc852b23a31ee5da4fde537	P2d: + deobf jar file name and MappingConfiguration Mapping-Name (start-up, before Main), MixinServiceKnot feature validator/advice provider (Mixin messages); define path unchanged
+0.19.1	4756c560cfa6d0e0455e9b4b6e8a0ad3de752a92f56507d093feb2898ff071de	P2d: only VERSION
+0.19.2	92773fb270aba8d54e12532a3a86d3502caf0df0ccd05189093b090750ed562c	P2d: only VERSION
+0.19.3	a2fb0e804fbb7de35ee612ce9aa9a591359ec4e6ecb6d193380fd82f9f1c8a2e	P2d: + a remap warning condition in FabricLoaderImpl (start-up)
+0.19.4	ad1c01745f042eb6617d9a658e46c8c8f76f039f984902f4c16b7f704e50eeca	P2d: + MinecraftGameProvider isMinecraftClass prefixes (renderpearl/math/realmsclient) and FabricTransformer DISABLE_ENVIRONMENT_STRIP (static, read at class init); P runs the real FabricTransformer/getBuiltinTransforms through handles (A1), so it follows both
+0.19.5	99d576cd689f8e5de9b6d7f5d628c02b1e6da8725287a1f4cbd6bb3d310a6a34	P2d: only VERSION
+0.20.0	14ff3d513474cb803b69fc71bf617a5dfd5a33a858933c0aee228a89f6eb07f4	R2/R3 source audit; P2d step 0.19.5->0.20.0: DependencyOverrides field, KnotClassDelegate manifest read via a READ_ONLY jar FS
+0.20.1	f5d8014c92111b0641542bbd4192fa88909cf944e8f596ddd6b640118bb4081d	R2/R3 source audit

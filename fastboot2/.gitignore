@@ -1,0 +1,12 @@
+build
+.gradle
+run
+runs
+logs
+*.log.gz
+out
+.idea
+*.iml
+versions/*/build/
+versions/*/run/
+.kotlin/

@@ -1,0 +1,19 @@
+#
+# https://help.github.com/articles/dealing-with-line-endings/
+#
+# Linux start scripts should use LF
+gradlew                 text eol=lf
+
+# These are Windows script files and should use CRLF
+*.bat                   text eol=crlf
+
+# Files packed verbatim into release jars must be LF in every checkout, or a
+# Windows build (core.autocrlf=true) ships CRLF resources and the jar differs from CI's.
+/LICENSE                                     text eol=lf
+/fastboot2/src/main/resources/**             text eol=lf
+/fastboot2/versions/*/src/main/resources/**  text eol=lf
+
+# Binary files must never have line endings modified (overrides wildcards above)
+*.jar                   binary -eol
+*.png                   binary -eol
+

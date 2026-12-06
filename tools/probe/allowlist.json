@@ -1,0 +1,6 @@
+[
+  {"section": "^(model_map/.*|block_models)$", "key": "create:[a-z_]*fluid_pipe", "why": "Create fluid-pipe model class (CTModel vs PipeAttachmentModel) varies between runs in both arms (known since the 2.0 Linux/Windows probes)"},
+  {"section": "^mods$", "key": "^fastboot$", "why": "FastBoot itself (also why the title footer's mod count differs by 1)"},
+  {"section": "^packs_(selected|loaded)$", "value": "(^|[/:])fastboot$", "why": "FastBoot's own mod resource pack, where the loader lists one per mod (2.0 groundwork: the jar carries assets/fastboot/icon.png and no pack.mcmeta, so Fabric API now lists a fastboot pack too; still no resource of the game's namespaces)"},
+  {"section": "^registry/", "key": "^lithostitched:", "why": "Lithostitched (Fabric rep pack) registers its types in a different order every run: its entry ids differ between two no-jar runs as much as between the arms (127 entries in 20 registries over 4 runs)"}
+]

@@ -1,0 +1,40 @@
+# Loader-component jars FastBoot prefetch's path ML (NeoForge 21.1, ML-a) is audited against: url sha256, pinned
+# 2026-11-21, each checked against the repository's .sha1 first. Used by tools/prefetch/allowlist/gen.sh and
+# tools/tests/run.sh (prefetch-ml, prefetch-pkg). From the NeoForge 21.1.x .module metadata
+# (design analysis-v3/sources/neoforge-version-matrix.txt): FML (net.neoforged.fancymodloader:loader) 4.0.24-4.0.45,
+# ModLauncher 11.0.4 (21.1.1-178) / 11.0.5 (21.1.179+), SecureJarHandler 3.0.8, FabricMC Mixin 0.14.0 (21.1.1-25),
+# 0.15.2 (21.1.26-253), 0.16.4 (21.1.254+), JarJarFileSystems 0.4.1, accesstransformers + at-modlauncher 10.0.1, and
+# the ASM builds 21.1.x names (9.5 at 21.1.1, 9.8 at 21.1.219; 9.6, 9.7, 9.7.1 in between; 9.8 is in jars-cp.txt).
+# NeoForge 21.3-21.5 (FML 5-7, at-modlauncher 11.0.x) and 21.8 (FML 9, ML-b) are not allow-listed yet (NOTES-P2c).
+https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.14.0+mixin.0.8.6/sponge-mixin-0.14.0+mixin.0.8.6.jar 3f22c86d1a89e0c2b1cdd4388d495b50c744add9a7f2e96a8937f0dfd8d0f0b1
+https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar 1d45cfe3ae4a2eab38dc74276803748cf799088986260d6d912e50ddb35d15c5
+https://maven.fabricmc.net/net/fabricmc/sponge-mixin/0.16.4+mixin.0.8.7/sponge-mixin-0.16.4+mixin.0.8.7.jar 921a2ca066d82d15d2939efd5eb22754e308db74b1e4277130a76625c3638dfd
+https://maven.neoforged.net/releases/cpw/mods/modlauncher/11.0.4/modlauncher-11.0.4.jar 790b76e93c1c21c7ab6086237c213bc5297663f9e65176ee5a5e56c40041dc51
+https://maven.neoforged.net/releases/cpw/mods/securejarhandler/3.0.8/securejarhandler-3.0.8.jar 945c63d6deafc821616b0380c23867d9b8c2852438f8a6df72732ab933fc587d
+https://maven.neoforged.net/releases/net/neoforged/accesstransformers/10.0.1/accesstransformers-10.0.1.jar 89fb0dc3d68f8a5961f309ee110dad7d2c1094ba204595602b71e02e104838a1
+https://maven.neoforged.net/releases/net/neoforged/accesstransformers/at-modlauncher/10.0.1/at-modlauncher-10.0.1.jar 2a4b447c6944a2b89e383c1eed9a26bb5cc60330a5bb26ef0a912a38d52df935
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/4.0.24/loader-4.0.24.jar c76d1e7c27b40dcb4ba9f376766a95845647dff21f5e3a77d32858461f109ca1
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/4.0.29/loader-4.0.29.jar 1d054a1606a6a07066851a91b277349608a0bea043660290b4e558a9e0d996c1
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/4.0.31/loader-4.0.31.jar 8d66f65938f0cad6d4b0903a8f0cd5a8ad5c54b143646c99fc9be4d52184be59
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/4.0.34/loader-4.0.34.jar c1c4e40edbe1f981374f14024cc36156bce333e5a283939dce23d5bf91dabd1a
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/4.0.35/loader-4.0.35.jar c84ef746fe152c5f6de58a59c56276e3395795ea0f027180c14b465dca4893f2
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/4.0.37/loader-4.0.37.jar 78e26abee4192c6b6bf4c03c358b0f377c3304e437fe47dbdf8cf39df531c192
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/4.0.38/loader-4.0.38.jar aa7f1f63c8d615d23fca04148d1b0b1602fb3f726ad993f485475e34fb314bbf
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/4.0.39/loader-4.0.39.jar 2c5b1386bba0e77c769e95d53eb2edb00773ef3bded5196a44277ade8f112534
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/4.0.40/loader-4.0.40.jar c4be34ae0856207249e7e79196b1ed6638c9b93a59a3993e3eb8c137d535ec20
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/4.0.41/loader-4.0.41.jar bf490b3c254738339932ecfb3068607ff7b9d3622086cd3c476f979f4981cda9
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/4.0.42/loader-4.0.42.jar 182fcee7ed6e2be4c815bd08d2c766d355c58ab1e227b6ffd84ed26a0f71b6d6
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/4.0.43/loader-4.0.43.jar ba406038d0ce8242391bb23b9974648748d217b67332c0db620fcabf50edbc37
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/4.0.44/loader-4.0.44.jar f2096cd86d605c0484971fc712208e0dc6cecfe53e056db61d44a98cadc19499
+https://maven.neoforged.net/releases/net/neoforged/fancymodloader/loader/4.0.45/loader-4.0.45.jar 8390398e67df23e72d85ed809685be2752c8ec545b7cbb6ad4b70fdc81e4dcd4
+https://maven.neoforged.net/releases/net/neoforged/JarJarFileSystems/0.4.1/JarJarFileSystems-0.4.1.jar d9f88af1223ff23395c64ff0b0fe367563288a37bd38709bf667b6b39944bfab
+https://repo1.maven.org/maven2/org/ow2/asm/asm/9.5/asm-9.5.jar b62e84b5980729751b0458c534cf1366f727542bb8d158621335682a460f0353
+https://repo1.maven.org/maven2/org/ow2/asm/asm/9.6/asm-9.6.jar 3c6fac2424db3d4a853b669f4e3d1d9c3c552235e19a319673f887083c2303a1
+https://repo1.maven.org/maven2/org/ow2/asm/asm/9.7.1/asm-9.7.1.jar 8cadd43ac5eb6d09de05faecca38b917a040bb9139c7edeb4cc81c740b713281
+https://repo1.maven.org/maven2/org/ow2/asm/asm/9.7/asm-9.7.jar adf46d5e34940bdf148ecdd26a9ee8eea94496a72034ff7141066b3eea5c4e9d
+https://repo1.maven.org/maven2/org/ow2/asm/asm-tree/9.5/asm-tree-9.5.jar 3c33a648191079aeaeaeb7c19a49b153952f9e40fe86fbac5205554ddd9acd94
+https://repo1.maven.org/maven2/org/ow2/asm/asm-tree/9.6/asm-tree-9.6.jar c43ecf17b539c777e15da7b5b86553b377e2d39a683de6285567d5283888e7ef
+https://repo1.maven.org/maven2/org/ow2/asm/asm-tree/9.7.1/asm-tree-9.7.1.jar 9929881f59eb6b840e86d54570c77b59ce721d104e6dfd7a40978991c2d3b41f
+https://repo1.maven.org/maven2/org/ow2/asm/asm-tree/9.7/asm-tree-9.7.jar 62f4b3bc436045c1acb5c3ba2d8ec556ec3369093d7f5d06c747eb04b56d52b1
+https://repo1.maven.org/maven2/org/ow2/asm/asm-tree/9.8/asm-tree-9.8.jar 14b7880cb7c85eed101e2710432fc3ffb83275532a6a894dc4c4095d49ad59f1
+https://maven.neoforged.net/releases/cpw/mods/modlauncher/11.0.5/modlauncher-11.0.5.jar fd9b9fc7cf043d2264ea0113eac6b258f0a71fece5b00e831bfbdf9726c78a24

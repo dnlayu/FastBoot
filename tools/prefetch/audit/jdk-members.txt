@@ -1,0 +1,104 @@
+# Audited JDK members per newest GA (tools/prefetch/audit/watch.py jdk --write-jdk-baseline).
+# feature TAB tag TAB source path TAB member signature TAB hash (comments/whitespace ignored)
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	Package definePackage\(Class<\?> c\)	9178d4164d5e26a9
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	Package definePackage\(String name, Module m\)	34ec08f513fc1f7f
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	private NamedPackage getNamedPackage\(	9ddfdca9ced0c77a
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	private Package toPackage\(	d2a67ed6128aa142
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	private ProtectionDomain preDefineClass\(	4f404c122a14979f
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	private void postDefineClass\(	ec4ec9fe9290e6a3
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	protected Object getClassLoadingLock\(	c1b7edfd3b7f48e7
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	protected Package definePackage\(String name, String specTitle	228fb1542b143dfd
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	protected final Class<\?> defineClass\(String name, byte\[\] b, int off, int len,\s*ProtectionDomain	cee0dda485473918
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	public final Module getUnnamedModule\(\)	8ecf941c523bcfd5
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	public final Package getDefinedPackage\(String name\)	98b91e00d34eb8b6
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	public final Package\[\] getDefinedPackages\(\)	0d5ab911cb6ae972
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/NamedPackage.java	class NamedPackage	3bb750555893050d
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/NamedPackage.java	static Package toPackage\(String name, Module module\)	b8d13a8a2153aa26
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/Package.java	    Package\(String name, Module module\)	3ffcb401ef9debe8
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/Package.java	    Package\(String name,\s*String spectitle	2784cd828bd520fb
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/Package.java	private VersionInfo\(String spectitle	089f7f060a90f0c4
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/Package.java	public String getImplementationVersion\(\)	24d703e10a059b1a
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/Package.java	public String getSpecificationTitle\(\)	668f951a515c5065
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/Package.java	public boolean isSealed\(\)	65c3bfea85b30f02
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/Package.java	static VersionInfo getInstance\(	df7b122a37f6e45d
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/Throwable.java	public Throwable\(String message\)	cd5de7ab9cb8e0a7
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/Throwable.java	public synchronized Throwable fillInStackTrace\(\)	114865ec376d31d9
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/Throwable.java	static boolean jfrTracing	MISSING
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/invoke/MethodHandles.java	LINE:static final Lookup IMPL_LOOKUP	ebaa0f3127000370
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/lang/invoke/MethodHandles.java	private Lookup\(Class<\?> lookupClass, Class<\?> prevLookupClass, int allowedModes\)	56ae8cefe464572c
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/util/jar/Attributes.java	public Object get\(Object name\)	c1c5bd4041af5abb
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/util/jar/Attributes.java	public String getValue\(Name name\)	500ca737f3f2560a
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/util/jar/Attributes.java	public boolean equals\(Object o\)\s*\{\s*if \(this == o\)	8168a3ea0978e6d7
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/util/jar/Attributes.java	public int hashCode\(\)\s*\{\s*return hashCode;	410b65e94d34b5fc
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/util/jar/Manifest.java	public Attributes getAttributes\(String name\)	97a2fed51db65eb5
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/util/jar/Manifest.java	public Attributes getMainAttributes\(\)	e27ec271fa11c2ac
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/java/util/jar/Manifest.java	public Map<String,\s*Attributes> getEntries\(\)	6dcd50bbf27d6511
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/jdk/internal/loader/URLClassPath.java	URL\[\] getClassPath\(\) throws IOException	7fe0ec9fd2cf5bf5
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/jdk/internal/loader/URLClassPath.java	private Loader getLoader\(final URL url\)	eae06d99664194a3
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/jdk/internal/loader/URLClassPath.java	private static URL\[\] parseClassPath\(	ccee452a58b31288
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/jdk/internal/loader/URLClassPath.java	private synchronized Loader getLoader\(int index\)	d0297954b73d704d
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/jdk/internal/loader/URLClassPath.java	static URL tryResolveFile\(	0b735dc094972f4b
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/jdk/internal/loader/URLClassPath.java	static URL tryResolveNonFile\(	d14b6690e98d13d0
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/jdk/internal/loader/URLClassPath.java	static URL tryResolve\(URL base	7e3efdc0d290d2b3
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/jdk/internal/loader/URLClassPath.java	static boolean isRelative\(	688951743845bc3a
+21	jdk-21.0.13.1-ga	src/java.base/share/classes/jdk/internal/reflect/ReflectionFactory.java	public final Constructor<\?> newConstructorForSerialization\(Class<\?> cl,\s*Constructor<\?> constructorToCall\)	d934297c168bda06
+21	jdk-21.0.13.1-ga	src/jdk.unsupported/share/classes/sun/misc/Unsafe.java	LINE:MEMORY_ACCESS_OPTION\s*=	MISSING
+21	jdk-21.0.13.1-ga	src/jdk.unsupported/share/classes/sun/misc/Unsafe.java	LINE:private static final Unsafe theUnsafe	bfde93a69f36455b
+21	jdk-21.0.13.1-ga	src/jdk.unsupported/share/classes/sun/misc/Unsafe.java	LINE:static (@Stable )?boolean memoryAccessWarned	MISSING
+21	jdk-21.0.13.1-ga	src/jdk.unsupported/share/classes/sun/misc/Unsafe.java	private static void beforeMemoryAccess\(	MISSING
+21	jdk-21.0.13.1-ga	src/jdk.unsupported/share/classes/sun/misc/Unsafe.java	public Object getObject\(Object o, long offset\)	2d5a96107a7d7e2f
+21	jdk-21.0.13.1-ga	src/jdk.unsupported/share/classes/sun/misc/Unsafe.java	public Object staticFieldBase\(Field f\)	d1d78a58e6a5451f
+21	jdk-21.0.13.1-ga	src/jdk.unsupported/share/classes/sun/misc/Unsafe.java	public long staticFieldOffset\(Field f\)	69eea691a9d034eb
+21	jdk-21.0.13.1-ga	src/jdk.unsupported/share/classes/sun/reflect/ReflectionFactory.java	public Constructor<\?> newConstructorForSerialization\(Class<\?> cl,\s*Constructor<\?> constructorToCall\)	4da6ff148bcdfbd7
+21	jdk-21.0.13.1-ga	src/jdk.unsupported/share/classes/sun/reflect/ReflectionFactory.java	public static ReflectionFactory getReflectionFactory\(\)	b877ce2e4714c42f
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	Package definePackage\(Class<\?> c\)	9178d4164d5e26a9
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	Package definePackage\(String name, Module m\)	34ec08f513fc1f7f
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	private NamedPackage getNamedPackage\(	9ddfdca9ced0c77a
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	private Package toPackage\(	d2a67ed6128aa142
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	private ProtectionDomain preDefineClass\(	4f404c122a14979f
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	private void postDefineClass\(	ec4ec9fe9290e6a3
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	protected Object getClassLoadingLock\(	c1b7edfd3b7f48e7
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	protected Package definePackage\(String name, String specTitle	228fb1542b143dfd
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	protected final Class<\?> defineClass\(String name, byte\[\] b, int off, int len,\s*ProtectionDomain	cee0dda485473918
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	public final Module getUnnamedModule\(\)	8ecf941c523bcfd5
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	public final Package getDefinedPackage\(String name\)	98b91e00d34eb8b6
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/ClassLoader.java	public final Package\[\] getDefinedPackages\(\)	0d5ab911cb6ae972
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/NamedPackage.java	class NamedPackage	3bb750555893050d
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/NamedPackage.java	static Package toPackage\(String name, Module module\)	b8d13a8a2153aa26
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/Package.java	    Package\(String name, Module module\)	3ffcb401ef9debe8
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/Package.java	    Package\(String name,\s*String spectitle	2784cd828bd520fb
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/Package.java	private VersionInfo\(String spectitle	089f7f060a90f0c4
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/Package.java	public String getImplementationVersion\(\)	24d703e10a059b1a
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/Package.java	public String getSpecificationTitle\(\)	668f951a515c5065
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/Package.java	public boolean isSealed\(\)	65c3bfea85b30f02
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/Package.java	static VersionInfo getInstance\(	df7b122a37f6e45d
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/Throwable.java	public Throwable\(String message\)	2b75c3ccfdddf034
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/Throwable.java	public synchronized Throwable fillInStackTrace\(\)	114865ec376d31d9
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/Throwable.java	static boolean jfrTracing	f3d9f14a842267a8
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/invoke/MethodHandles.java	LINE:static final Lookup IMPL_LOOKUP	ebaa0f3127000370
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/lang/invoke/MethodHandles.java	private Lookup\(Class<\?> lookupClass, Class<\?> prevLookupClass, int allowedModes\)	56ae8cefe464572c
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/util/jar/Attributes.java	public Object get\(Object name\)	c1c5bd4041af5abb
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/util/jar/Attributes.java	public String getValue\(Name name\)	500ca737f3f2560a
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/util/jar/Attributes.java	public boolean equals\(Object o\)\s*\{\s*if \(this == o\)	8168a3ea0978e6d7
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/util/jar/Attributes.java	public int hashCode\(\)\s*\{\s*return hashCode;	410b65e94d34b5fc
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/util/jar/Manifest.java	public Attributes getAttributes\(String name\)	97a2fed51db65eb5
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/util/jar/Manifest.java	public Attributes getMainAttributes\(\)	e27ec271fa11c2ac
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/java/util/jar/Manifest.java	public Map<String,\s*Attributes> getEntries\(\)	6dcd50bbf27d6511
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/jdk/internal/loader/URLClassPath.java	URL\[\] getClassPath\(\) throws IOException	7fe0ec9fd2cf5bf5
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/jdk/internal/loader/URLClassPath.java	private Loader getLoader\(final URL url\)	553a13af6b92691e
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/jdk/internal/loader/URLClassPath.java	private static URL\[\] parseClassPath\(	ccee452a58b31288
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/jdk/internal/loader/URLClassPath.java	private synchronized Loader getLoader\(int index\)	13b6fda1ce21e17e
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/jdk/internal/loader/URLClassPath.java	static URL tryResolveFile\(	0b735dc094972f4b
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/jdk/internal/loader/URLClassPath.java	static URL tryResolveNonFile\(	d14b6690e98d13d0
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/jdk/internal/loader/URLClassPath.java	static URL tryResolve\(URL base	7e3efdc0d290d2b3
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/jdk/internal/loader/URLClassPath.java	static boolean isRelative\(	688951743845bc3a
+25	jdk-25.0.5.1-ga	src/java.base/share/classes/jdk/internal/reflect/ReflectionFactory.java	public final Constructor<\?> newConstructorForSerialization\(Class<\?> cl,\s*Constructor<\?> constructorToCall\)	d934297c168bda06
+25	jdk-25.0.5.1-ga	src/jdk.unsupported/share/classes/sun/misc/Unsafe.java	LINE:MEMORY_ACCESS_OPTION\s*=	696c0819482e93ad
+25	jdk-25.0.5.1-ga	src/jdk.unsupported/share/classes/sun/misc/Unsafe.java	LINE:private static final Unsafe theUnsafe	bfde93a69f36455b
+25	jdk-25.0.5.1-ga	src/jdk.unsupported/share/classes/sun/misc/Unsafe.java	LINE:static (@Stable )?boolean memoryAccessWarned	9c2fd71a75870fca
+25	jdk-25.0.5.1-ga	src/jdk.unsupported/share/classes/sun/misc/Unsafe.java	private static void beforeMemoryAccess\(	e659a0b27be0a1f2
+25	jdk-25.0.5.1-ga	src/jdk.unsupported/share/classes/sun/misc/Unsafe.java	public Object getObject\(Object o, long offset\)	e2a7d52638f39a54
+25	jdk-25.0.5.1-ga	src/jdk.unsupported/share/classes/sun/misc/Unsafe.java	public Object staticFieldBase\(Field f\)	bfcb79060a3aceaa
+25	jdk-25.0.5.1-ga	src/jdk.unsupported/share/classes/sun/misc/Unsafe.java	public long staticFieldOffset\(Field f\)	d3385f49d40b8be4
+25	jdk-25.0.5.1-ga	src/jdk.unsupported/share/classes/sun/reflect/ReflectionFactory.java	public Constructor<\?> newConstructorForSerialization\(Class<\?> cl,\s*Constructor<\?> constructorToCall\)	4da6ff148bcdfbd7
+25	jdk-25.0.5.1-ga	src/jdk.unsupported/share/classes/sun/reflect/ReflectionFactory.java	public static ReflectionFactory getReflectionFactory\(\)	a43a8c5136f8bf57

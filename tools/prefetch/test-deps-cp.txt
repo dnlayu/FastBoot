@@ -1,0 +1,11 @@
+# Test-only dependencies of the path-CP sets (tools/tests/run.sh prefetch-tierv/-cp/-tiera) and the tier-A generator:
+# url sha256, pinned 2026-11-21 (Maven artifacts checked against their .sha1 or Gradle's verified cache; Modrinth
+# files against Modrinth's sha512). Not part of the allow-list (gen.sh reads only jars-*.txt).
+https://repo1.maven.org/maven2/com/google/code/gson/gson/2.11.0/gson-2.11.0.jar 57928d6e5a6edeb2abd3770a8f95ba44dce45f3b23b7a9dc2b309c581552a78b
+https://repo1.maven.org/maven2/org/apache/logging/log4j/log4j-api/2.24.3/log4j-api-2.24.3.jar 5b4a0a0cd0e751ded431c162442bdbdd53328d1f8bb2bae5fc1bbeee0f66d80f
+https://repo1.maven.org/maven2/com/google/guava/guava/33.4.8-jre/guava-33.4.8-jre.jar f3d7f57f67fd622f4d468dfdd692b3a5e3909246c28017ac3263405f0fe617ed
+https://libraries.minecraft.net/com/mojang/logging/1.7.12/logging-1.7.12.jar 3c7ac9742fa98c773275379eb1046c048b5d2ee989152a8c69e7ba696c3f8538
+https://maven.neoforged.net/releases/net/neoforged/mergetool/2.0.7/mergetool-2.0.7-api.jar e78f586e085206e3b5699bf0a8de3ee94c59dd34d8cd5b4033e8c58e5ac9c2ec
+https://cdn.modrinth.com/data/u58R1TMW/versions/Fdq3p4uT/connector-3.0.0-beta.7%2B26.1.2-full.jar a10314039d51fe6e6980d57dee957a959b3a6e81b4ed66bcd416cadbb09f254d
+https://cdn.modrinth.com/data/idMHQ4n2/versions/yyYvYfZI/CustomSkinLoader_Universal-15.1.jar c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb
+https://cdn.modrinth.com/data/PWERr14M/versions/EsMILcyc/I18nUpdateMod-3.8.0-all.jar 340116c57f1aee1d8f69e8c120ae996c3057026b12e44ca960b1c2ee984a02ee

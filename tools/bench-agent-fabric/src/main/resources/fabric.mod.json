@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "benchagent",
+  "version": "1.0.0",
+  "name": "Bench agent (test harness)",
+  "description": "Startup timing harness for the FastBoot Fabric benchmark. Does nothing unless -Dbenchagent.out is set.",
+  "license": "LicenseRef-PolyForm-Shield-1.0.0",
+  "environment": "client",
+  "entrypoints": { "client": ["net.dnlayu.benchagent.BenchAgent"] },
+  "mixins": [ { "config": "benchagent.mixins.json", "environment": "client" } ],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21" }
+}

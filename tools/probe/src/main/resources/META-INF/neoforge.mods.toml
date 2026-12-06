@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="PolyForm-Shield-1.0.0"
+
+[[mods]]
+modId="fbprobe"
+version="${probe_version}"
+displayName="FastBoot light parity probe (test harness)"
+authors="dnlayu"
+description='''Test harness only, never shipped. Does nothing unless -Dfbprobe.out is set.'''
+
+[[mixins]]
+config="fbprobe.mixins.json"
+
+[[dependencies.fbprobe]]
+modId="neoforge"
+type="required"
+versionRange="${neo_version_range}"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.fbprobe]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="CLIENT"

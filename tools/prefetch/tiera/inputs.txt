@@ -1,0 +1,22 @@
+# Inputs of prefetch/tier-a.txt (tools/prefetch/tiera/gen.sh). kind url sha256 label.
+# jech: every JustEnoughCharacters NeoForge build for Minecraft 1.21.9-26.3 on Modrinth (project I7k4B65h), queried
+#       2026-11-21; each download checked against Modrinth's sha512 first.
+# neoforge: one universal jar per distinct nested coremods jar in neoforge-builds.txt (the first build of each); its
+#       coremods code is run to compute the census (C18).
+jech	https://cdn.modrinth.com/data/I7k4B65h/versions/ozrs9zqT/jecharacters-26.1.2-neoforge-4.6.9.jar	7126bf837295dcff3b276946805f46909fe41481f488dd9a4d43a7a0a38f627e	4.6.9 (1.21.11..26.3)
+jech	https://cdn.modrinth.com/data/I7k4B65h/versions/u7l1Jo9g/jecharacters-1.21.10-neoforge-4.6.9.jar	8924d66b0d7718b583bc64fad9aee95fdfbcd7f22db7d959eb59d70cfc027501	4.6.9 (1.21.10..1.21.9)
+jech	https://cdn.modrinth.com/data/I7k4B65h/versions/ehaG4iXt/jecharacters-26.1.2-neoforge-4.6.8.jar	e402f2cac0c9957244f179cccc073909e3a4d0cef0e373a0c62c079e98e8e4e2	4.6.8 (1.21.11..26.2)
+jech	https://cdn.modrinth.com/data/I7k4B65h/versions/KA8WXefs/jecharacters-26.1.2-neoforge-4.6.8.jar	2db3f8e097b7701cd011d98cd649ddea0491f9b472bdb010e3e75639fe3ab727	4.6.8 (1.21.10..1.21.9)
+jech	https://cdn.modrinth.com/data/I7k4B65h/versions/apO6esJX/jecharacters-26.1.2-neoforge-4.6.7.jar	89ed29fa9f37a6f950c0cc525336b845732bbdfdb5591ce971739b9b5aaece9a	4.6.7 (26.1..26.2)
+jech	https://cdn.modrinth.com/data/I7k4B65h/versions/uh5459Q4/jecharacters-26.1.2-neoforge-4.6.4.jar	b795362424e2838a120e63270f0861618cb12a0bd299cccdb9e3c10ab469b21e	4.6.4 (1.21.11..26.1.2)
+jech	https://cdn.modrinth.com/data/I7k4B65h/versions/N1a71fwZ/jecharacters-1.21.10-neoforge-4.6.4.jar	197d49bca45082409e258e4a41f6e1f9bc514b037a94d79ef05bb1cb3091b6bb	4.6.4 (1.21.10..1.21.9)
+jech	https://cdn.modrinth.com/data/I7k4B65h/versions/LydtK4Q7/jecharacters-26.1.2-neoforge-4.6.3.jar	f1c38cd95d49a3e8abaf37096016bbbc3914b00a754e34be7b7b50c5243904c1	4.6.3 (26.1..26.1.2)
+jech	https://cdn.modrinth.com/data/I7k4B65h/versions/sEe7Y293/jecharacters-26.1.2-neoforge-4.6.2.jar	1f242fe245da9cac76a24655b6799f151877d483c64dd2c7de19df94056e4824	4.6.2 (1.21.10..26.1.2)
+jech	https://cdn.modrinth.com/data/I7k4B65h/versions/y2Ywjd3e/jecharacters-26.1.2-neoforge-4.6.1.jar	af29e6e5daf622d6cc70a50b04c434da1dfc29dcb4ffe8e96bd183d457564a26	4.6.1 (26.1..26.1.2)
+jech	https://cdn.modrinth.com/data/I7k4B65h/versions/80xYGI0J/jecharacters-1.21.10-neoforge-4.6.0.jar	006a81fc7b23b0a9da29b3716cae0e6df18c5da76c0a735f0dc7a9369df66d6e	4.6.0 (1.21.10..1.21.9)
+neoforge	https://maven.neoforged.net/releases/net/neoforged/neoforge/21.10.63/neoforge-21.10.63-universal.jar	28dc388d514f487be65ab377211362bc54c71a050f54b89dd48a9018248d688e	21.10.63
+neoforge	https://maven.neoforged.net/releases/net/neoforged/neoforge/21.11.42/neoforge-21.11.42-universal.jar	0bba6d7cedc69ab53a308aacc8acd270e0739a9ce7341aed5185dc3480ca2673	21.11.42
+neoforge	https://maven.neoforged.net/releases/net/neoforged/neoforge/26.1.2.71/neoforge-26.1.2.71-universal.jar	f0fb44cb50f65bc10389df4dea674b9aa3df1ac2045135bfd63ce364e28dbaea	26.1.2.71
+neoforge	https://maven.neoforged.net/releases/net/neoforged/neoforge/26.2.0.57/neoforge-26.2.0.57-universal.jar	f9baa9303675aa80286115ea6cdbbd12ccd2547947e69e15726bd7285ec00ec8	26.2.0.57
+neoforge	https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.76/neoforge-26.3.0.76-universal.jar	02620022710df8f62038839b1743ef32033579762831b8b0bb84caee5b3b99de	26.3.0.76
+neoforge	https://maven.neoforged.net/releases/net/neoforged/neoforge/26.3.0.102/neoforge-26.3.0.102-universal.jar	8e328af4caf2878ca1ac8a6a18ac22698d1b3ee42903cd880279cd0bee70ae4b	26.3.0.102

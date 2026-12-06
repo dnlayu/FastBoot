@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "net.dnlayu.fastboot.mixin.client",
+  "plugin": "net.dnlayu.fastboot.mixin.FastBootMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "LoadingOverlayMixin",
+    "MainHeadMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

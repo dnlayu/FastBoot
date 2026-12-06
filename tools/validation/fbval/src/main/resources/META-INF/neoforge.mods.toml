@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="PolyForm-Shield-1.0.0"
+
+[[mods]]
+modId="fbval"
+version="${fbval_version}"
+displayName="FastBoot groundwork validation (test harness)"
+authors="dnlayu"
+description='''Test harness only, never shipped. Does nothing unless -Dfbval.out is set.'''
+
+[[mixins]]
+config="fbval.mixins.json"
+
+[[dependencies.fbval]]
+modId="neoforge"
+type="required"
+versionRange="${neo_version_range}"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.fbval]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="CLIENT"

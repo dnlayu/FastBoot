@@ -1,0 +1,84 @@
+name: Bug Report
+description: Report a crash, freeze, wrong behavior, or mod incompatibility
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before opening an issue, please search [existing issues](https://github.com/dnlayu/FastBoot/issues) to avoid
+        duplicates, and make sure you are running the latest FastBoot release for your Minecraft version.
+
+        If you want to confirm whether FastBoot is involved, launch once with `-Dfastboot.enabled=false` (turns off all
+        FastBoot hooks) or `prefetch=false` in `config/fastboot.properties`.
+
+  - type: dropdown
+    id: loader
+    attributes:
+      label: Mod Loader
+      options:
+        - NeoForge
+        - Fabric
+    validations:
+      required: true
+
+  - type: input
+    id: versions
+    attributes:
+      label: Minecraft, Loader, and Java versions
+      placeholder: "e.g., Minecraft 1.21.1, NeoForge 21.1.218, Java 21.0.6"
+    validations:
+      required: true
+
+  - type: input
+    id: jar
+    attributes:
+      label: FastBoot JAR filename
+      placeholder: "e.g., fastboot-neoforge-2.0.0+mc1.21.1-1.21.11.jar"
+    validations:
+      required: true
+
+  - type: input
+    id: self_check
+    attributes:
+      label: FastBoot self-check line from latest.log
+      description: Search logs/latest.log for "FastBoot 2.0.0 self-check" (or note if it was not logged before the crash).
+      placeholder: "FastBoot 2.0.0 self-check OK: ..."
+    validations:
+      required: false
+
+  - type: dropdown
+    id: prefetch_off
+    attributes:
+      label: Does it still happen with prefetch=false in config/fastboot.properties?
+      options:
+        - Yes, still happens with prefetch=false
+        - No, only happens with prefetch=true
+        - Did not test yet
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly, including expected vs actual behavior and any other mods involved.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, JVM arguments, and mod list
+      description: Paste a link (e.g. mclo.gs / Gist) or attach logs/latest.log, any crash report, JVM arguments, and your mod list.
+    validations:
+      required: true

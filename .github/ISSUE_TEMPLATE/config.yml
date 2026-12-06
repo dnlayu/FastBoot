@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Configuration Reference
+    url: https://github.com/dnlayu/FastBoot/blob/main/docs/configuration.md
+    about: How to configure FastBoot or turn off individual features
+  - name: How FastBoot Works & Limits
+    url: https://github.com/dnlayu/FastBoot/blob/main/docs/how-it-works.md
+    about: Technical details, safety boundaries, and setups where prefetch switches off automatically

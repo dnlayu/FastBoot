@@ -1,0 +1,76 @@
+{
+ "_comment": "Audited JDK members (design v3.2 \u00a77.10 package step = pkgspec, C14 = c14spec, plus the ML route ladder's members). tools/prefetch/audit/watch.py jdk hashes each member (comments/whitespace ignored) on the newest GA tag of JDK 21 and 25; LINE: = the one matching line (fields).",
+ "src/java.base/share/classes/java/lang/ClassLoader.java": [
+  "public final Package getDefinedPackage\\(String name\\)",
+  "Package definePackage\\(String name, Module m\\)",
+  "private Package toPackage\\(",
+  "protected Package definePackage\\(String name, String specTitle",
+  "private NamedPackage getNamedPackage\\(",
+  "private void postDefineClass\\(",
+  "public final Package\\[\\] getDefinedPackages\\(\\)",
+  "Package definePackage\\(Class<\\?> c\\)",
+  "protected final Class<\\?> defineClass\\(String name, byte\\[\\] b, int off, int len,\\s*ProtectionDomain",
+  "private ProtectionDomain preDefineClass\\(",
+  "protected Object getClassLoadingLock\\(",
+  "public final Module getUnnamedModule\\(\\)"
+ ],
+ "src/java.base/share/classes/java/lang/Package.java": [
+  "    Package\\(String name,\\s*String spectitle",
+  "    Package\\(String name, Module module\\)",
+  "static VersionInfo getInstance\\(",
+  "private VersionInfo\\(String spectitle",
+  "public boolean isSealed\\(\\)",
+  "public String getSpecificationTitle\\(\\)",
+  "public String getImplementationVersion\\(\\)"
+ ],
+ "src/java.base/share/classes/java/lang/NamedPackage.java": [
+  "class NamedPackage",
+  "static Package toPackage\\(String name, Module module\\)"
+ ],
+ "src/java.base/share/classes/java/util/jar/Manifest.java": [
+  "public Attributes getAttributes\\(String name\\)",
+  "public Map<String,\\s*Attributes> getEntries\\(\\)",
+  "public Attributes getMainAttributes\\(\\)"
+ ],
+ "src/java.base/share/classes/java/util/jar/Attributes.java": [
+  "public String getValue\\(Name name\\)",
+  "public Object get\\(Object name\\)",
+  "public boolean equals\\(Object o\\)\\s*\\{\\s*if \\(this == o\\)",
+  "public int hashCode\\(\\)\\s*\\{\\s*return hashCode;"
+ ],
+ "src/java.base/share/classes/java/lang/Throwable.java": [
+  "public Throwable\\(String message\\)",
+  "public synchronized Throwable fillInStackTrace\\(\\)",
+  "static boolean jfrTracing"
+ ],
+ "src/java.base/share/classes/jdk/internal/loader/URLClassPath.java": [
+  "private static URL\\[\\] parseClassPath\\(",
+  "static URL tryResolve\\(URL base",
+  "static URL tryResolveFile\\(",
+  "static URL tryResolveNonFile\\(",
+  "static boolean isRelative\\(",
+  "private Loader getLoader\\(final URL url\\)",
+  "URL\\[\\] getClassPath\\(\\) throws IOException",
+  "private synchronized Loader getLoader\\(int index\\)"
+ ],
+ "src/java.base/share/classes/java/lang/invoke/MethodHandles.java": [
+  "private Lookup\\(Class<\\?> lookupClass, Class<\\?> prevLookupClass, int allowedModes\\)",
+  "LINE:static final Lookup IMPL_LOOKUP"
+ ],
+ "src/jdk.unsupported/share/classes/sun/reflect/ReflectionFactory.java": [
+  "public static ReflectionFactory getReflectionFactory\\(\\)",
+  "public Constructor<\\?> newConstructorForSerialization\\(Class<\\?> cl,\\s*Constructor<\\?> constructorToCall\\)"
+ ],
+ "src/java.base/share/classes/jdk/internal/reflect/ReflectionFactory.java": [
+  "public final Constructor<\\?> newConstructorForSerialization\\(Class<\\?> cl,\\s*Constructor<\\?> constructorToCall\\)"
+ ],
+ "src/jdk.unsupported/share/classes/sun/misc/Unsafe.java": [
+  "LINE:private static final Unsafe theUnsafe",
+  "public Object getObject\\(Object o, long offset\\)",
+  "public long staticFieldOffset\\(Field f\\)",
+  "public Object staticFieldBase\\(Field f\\)",
+  "LINE:MEMORY_ACCESS_OPTION\\s*=",
+  "LINE:static (@Stable )?boolean memoryAccessWarned",
+  "private static void beforeMemoryAccess\\("
+ ]
+}
