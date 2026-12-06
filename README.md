@@ -93,6 +93,15 @@ Open an issue on the [GitHub issue tracker](https://github.com/dnlayu/FastBoot/i
 Please include your Minecraft/loader/Java versions, the FastBoot jar filename, the `FastBoot 2.0.0 self-check` line,
 whether the issue still occurs with `prefetch=false`, your mod list, and `logs/latest.log`.
 
+## Development
+
+FastBoot 2.0 was rewritten in a private repo alongside internal benchmark setups and published here as a 2.0.0 release
+snapshot. All ongoing and future work will happen right here in this repository.
+
+During development, I used AI coding tools to help out with implementation, refactoring, and writing docs. All the
+design, JVM safety rules, profiling, benchmarks, and release testing were handled by me, though. The release jars are
+built reproducibly on GitHub Actions with published SHA-256 checksums for anyone who wants to verify them.
+
 ## License
 
 FastBoot is licensed under the [PolyForm Shield License 1.0.0](LICENSE). See [CONTRIBUTING.md](CONTRIBUTING.md) if you
